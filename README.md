@@ -1,5 +1,8 @@
 # تكنولوبيا — Technolobia
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/technolobia-tools-pages-dev "Verified by NoLoginTools.org")
+
+
 منصة تقنية عربية: أدوات مجانية في المتصفح، متجر تطبيقات أندرويد، وخدمات تقنية بأسعار مكتوبة قبل الاتفاق.
 
 ## المواقع
